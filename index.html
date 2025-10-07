@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>$Jester — XRP Meme Project</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ====== NAVBAR ====== -->
+  <header class="navbar" role="banner">
+    <div class="nav-left">
+      <img src="karakter.png" alt="$Jester" class="logo">
+      <span class="brand">$JESTER</span>
+    </div>
+
+    <nav class="nav-center" aria-label="Main navigation">
+      <a href="#about">{ABOUT}</a>
+      <a href="#memes">{MEMES}</a>
+      <a href="#members">{MEMBERS}</a>
+      <a href="#learn">{LEARN}</a>
+    </nav>
+
+    <div class="nav-right">
+      <!-- 🪙 First Ledger -->
+      <a href="https://firstledger.app" target="_blank" title="View on First Ledger">
+        <img src="first ledger.png" class="nav-logo" alt="First Ledger">
+      </a>
+
+      <!-- 💬 Telegram -->
+      <a href="https://t.me/jestercommunity" target="_blank" title="Join Telegram">
+        <img src="telegram.png" class="nav-logo" alt="Telegram">
+      </a>
+
+      <!-- 🧿 XRP Cafe -->
+      <a href="https://xrp.cafe/collection/jester" target="_blank" title="View on XRP Cafe">
+        <img src="xrp.cafe.png" class="nav-logo" alt="XRP Cafe">
+      </a>
+
+      <!-- 🕊️ X (Twitter) -->
+      <a href="https://x.com/Jester_xrp?t=2q3UE7uRxbX_zFeb9jORag&s=09" target="_blank" title="Follow on (Twitter)">
+        <img src="x.jpeg" class="nav-logo" alt="twitter">
+      </a>
+
+      <!-- Hamburger menu (mobile) -->
+      <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" role="menu" aria-hidden="true">
+      <a class="mobile-link" href="#about">ABOUT</a>
+      <a class="mobile-link" href="#memes">MEMES</a>
+      <a class="mobile-link" href="#members">MEMBERS</a>
+      <a class="mobile-link" href="#learn">LEARN</a>
+    </div>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <main class="hero">
+    <svg id="svg-root" viewBox="0 0 930 250" class="curved-text" xmlns="http://www.w3.org/2000/svg">
+      <path id="curve-top" d="M200 220 Q500 100 750 220" fill="transparent"></path>
+      <text>
+        <textPath xlink:href="#curve-top" startOffset="50%" text-anchor="middle" class="main-text">JESTER</textPath>
+      </text>
+
+      <path id="curve-bottom" d="M200 220 Q500 100 750 220" fill="transparent"></path>
+      <text>
+        <textPath xlink:href="#curve-bottom" startOffset="50%" text-anchor="middle" class="subtext">
+          <tspan class="on" dy="45" letter-spacing="5">ON</tspan>
+          <tspan class="spacer" dx="15"></tspan>
+          <tspan class="after" dx="70" letter-spacing="5">XRP LEDGER</tspan>
+        </textPath>
+      </text>
+
+<image id="x-img" href="X.png"
+       width="70" height="70"
+       x="360" y="170"
+       preserveAspectRatio="xMidYMid meet"></image>
+
+
+    </svg>
+
+    <img src="karakter.png" alt="Karakter Jester" class="karakter">
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-title">$Jester</div>
+      <nav class="footer-links">TERMS OF USE · PRIVACY POLICY</nav>
+      <div class="footer-copy">© 2025 Jester — All Rights Reserved</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
